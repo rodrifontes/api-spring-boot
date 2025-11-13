@@ -29,6 +29,10 @@ public class Medico {
     this.especialidade = especialidade;
   }
 
+  public Medico() {
+
+  }
+
   public Long getId() {
     return id;
   }
@@ -67,6 +71,16 @@ public class Medico {
 
   public void setEspecialidade(Especialidade especialidade) {
     this.especialidade = especialidade;
+  }
+
+  public void atualizarInformacoes(AtualizacaoMedicoDTO dados) {
+    if (dados.nome() != null) {
+      this.nome = dados.nome();
+    }
+
+    if (dados.email() != null) {
+      this.email = dados.email();
+    }
   }
 
 }
